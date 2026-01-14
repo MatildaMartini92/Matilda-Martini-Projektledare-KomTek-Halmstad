@@ -1,0 +1,174 @@
+index.html
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[Matilda Martini] – Visitkort</title>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #0f4c81, #1b6ca8);
+      color: #0a2540;
+    }
+
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 420px;
+      margin: 16px;
+      border-radius: 24px;
+      padding: 28px 24px 32px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.9rem;
+      font-weight: 700;
+    }
+
+    .title {
+      margin-top: 6px;
+      font-size: 1.05rem;
+      color: #1b6ca8;
+      font-weight: 500;
+    }
+
+    .company {
+      margin-top: 4px;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .contact {
+      margin-top: 24px;
+      text-align: left;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+      word-break: break-all;
+    }
+
+    .contact-item i {
+      margin-right: 12px;
+      color: #1b6ca8;
+      width: 20px;
+      text-align: center;
+    }
+
+    .buttons {
+      margin-top: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-primary {
+      background: #1b6ca8;
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: #f1f5f9;
+      color: #0a2540;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .description {
+      margin-top: 26px;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.75rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>[Matilda Martini]</h1>
+    <div class="title">[Projektledare-Steam Team]</div>
+    <div class="company">[KomTek Halmstad]</div>
+
+    <div class="contact">
+      <div class="contact-item">
+        <i class="fa-solid fa-phone"></i>
+        <span>[+46 73 774 03 96]</span>
+      </div>
+      <div class="contact-item">
+        <i class="fa-solid fa-envelope"></i>
+        <span>[matilda.martini@halmstad.se]</span>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <a href="kontakt.vcf" class="btn btn-primary">
+        <i class="fa-solid fa-user-plus"></i>
+        Spara kontakt
+      </a>
+
+      <!-- Ta bort knappen eller lämna href tom om den inte ska användas -->
+      <a href="[https://www.linkedin.com/in/matilda-martini-2aaaa220a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app]" class="btn btn-secondary">
+        <i class="fa-brands fa-linkedin"></i>
+        LinkedIn
+      </a>
+
+      <a href="[https://www.instagram.com/komtekhalmstad?igsh=MXY2YTZ0MHI4aTAzcw==]" class="btn btn-secondary">
+        <i class="fa-brands fa-instagram"></i>
+        Instagram
+      </a>
+    </div>
+
+    <div class="description">
+      [STEAM–Team en teknikarena för tjejer och ickebinära i 12–16 års ålder är ett treårigt arvsfondsprojekt som pågår mellan 2025-2028.
+Vår vision är att skapa en trygg och inspirerande mötesplats där tjejer och ickebinära kan utforska teknik på sina egna villkor.
+I vår teknikverkstad möts kreativitet, teknik och gemenskap. Deltagarna får prova på olika tekniska moment, experimentera, testa idéer och själva vara med och forma innehållet. 
+Projektet drivs som en klubb i vår befintliga förening för att kunna leva vidare även efter projekttiden, och vi hoppas att modellen ska kunna spridas till fler kommuner i framtiden.]
+    </div>
+
+    <footer>
+      © [År] [Matilda Martini]
+    </footer>
+  </div>
+</body>
+</html>
